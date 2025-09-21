@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>{% title %}</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #161616;
+            color: #eeeeee;
+        }
+
+        h1 {
+            color: #e7e7e7;
+        }
+
+        .features {
+            background: #080808;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .nav {
+            margin: 20px 0;
+        }
+
+        .nav a {
+            margin-right: 20px;
+            color: #007acc;
+            text-decoration: none;
+        }
+
+        .nav a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+<h1>
+    {% title %}
+</h1>
+<p>
+    {% subtitle %}
+</p>
+<div class="features">
+    <h2>{% title %}y Features</h2>
+    <ul>
+        {% for feature in features %}
+        <li>{{ feature }}</li>
+        {% endfor %}
+    </ul>
+</div>
+</body>
+
+</html>

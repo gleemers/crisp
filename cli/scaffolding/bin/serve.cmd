@@ -1,0 +1,3 @@
+@echo off
+
+gleam run
